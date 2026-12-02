@@ -14,7 +14,7 @@
       "lead": "Connect Strava: the Enduraw Report recalculates the pace of every new run for the conditions of the day, so you can compare your sessions with each other.",
       "cta": "Create my account",
       "heat": "Heat",
-      "heatDesc": "About 0.27% of pace per degree above 15.6 °C, to show what the session is worth in cool weather.",
+      "heatDesc": "Heat slows the pace: the correction shows what the session is worth in cool weather.",
       "wind": "Wind",
       "windDesc": "Headwind and tailwind, taken along your route, to isolate their effect on the effort.",
       "altitude": "Altitude",

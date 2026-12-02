@@ -14,7 +14,7 @@
       "lead": "Verbinde Strava: Enduraw Report berechnet das Tempo jedes neuen Laufs nach den Bedingungen des Tages neu, damit du deine Einheiten miteinander vergleichen kannst.",
       "cta": "Konto erstellen",
       "heat": "Hitze",
-      "heatDesc": "Etwa 0,27 % Tempo pro Grad über 15,6 °C, damit du siehst, was die Einheit bei kühlem Wetter wert wäre.",
+      "heatDesc": "Hitze bremst das Tempo: Die Korrektur zeigt, was die Einheit bei kühlem Wetter wert wäre.",
       "wind": "Wind",
       "windDesc": "Gegen- und Rückenwind entlang deiner Strecke, um ihren Einfluss auf die Anstrengung zu isolieren.",
       "altitude": "Höhe",
