@@ -154,7 +154,7 @@ write(
   "sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`,
 );
-write("robots.txt", `# https://www.robotstxt.org/robotstxt.html\nUser-agent: *\nDisallow:\n\nSitemap: ${SITE}/sitemap.xml\n`);
+write("robots.txt", `# https://www.robotstxt.org/robotstxt.html\n# Summary for language models: ${SITE}/llms.txt\nUser-agent: *\nDisallow:\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 fs.rmSync(SSR, { recursive: true, force: true });
 
