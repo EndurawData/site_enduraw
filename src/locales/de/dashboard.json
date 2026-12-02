@@ -66,13 +66,13 @@
         "f1": "Enduraw Report und Aktivitätenliste",
         "f2": "Zusammenfassung jeder Einheit, unbegrenzt",
         "f3": "Runner Matrix: Steckbrief und Performance-Labor",
-        "f4": "Eine Tiefenanalyse einer Einheit inklusive"
+        "f4": "6 Tiefenanalysen von Einheiten, unbefristet"
       },
       "starter": {
         "name": "Starter",
         "intro": "Alles aus Kostenlos, dazu:",
         "f1": "Runner Matrix nach jedem Lauf aktualisiert",
-        "f2": "2 Tiefenanalysen pro Monat"
+        "f2": "8 Tiefenanalysen pro Monat"
       },
       "pro": {
         "name": "Pro",
