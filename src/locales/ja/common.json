@@ -25,7 +25,13 @@
     "mentions": "法的表示",
     "privacy": "プライバシーポリシー",
     "cgu": "利用規約",
-    "subprocessors": "再委託先"
+    "subprocessors": "再委託先",
+    "askAi": {
+      "title": "AI に聞く",
+      "google": "Google AI モード",
+      "llms": "LLM 向け",
+      "prompt": "トレイルラン、ロードラン、または自転車をしていて、Enduraw を検討しています。https://enduraw.co/llms.txt と https://enduraw.co をもとに、Enduraw が何を提供しているか、無料で何ができるか、ラボテスト・コーチング・ペーシングプランの料金、そしてどんなアスリートに向いていて、どんな人にはあまり向かないかを、いくつかの要点で教えてください。出典を示し、確認できなかった点も教えてください。"
+    }
   },
   "a11y": {
     "skip": "本文へ移動"

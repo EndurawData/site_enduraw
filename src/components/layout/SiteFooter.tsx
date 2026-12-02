@@ -1,7 +1,16 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ADDRESS, EMAILS, LINKS, mailto } from "@/lib/links";
+import { ADDRESS, EMAILS, LINKS, SITE_URL, mailto } from "@/lib/links";
+
+/** Assistants qui acceptent une question pré-remplie dans l'URL. */
+const ASSISTANTS = [
+  { name: "ChatGPT", url: "https://chatgpt.com/?q=" },
+  { name: "Claude", url: "https://claude.ai/new?q=" },
+  { name: null, url: "https://www.google.com/search?udm=50&q=" },
+  { name: "Grok", url: "https://grok.com/?q=" },
+  { name: "Perplexity", url: "https://www.perplexity.ai/search?q=" },
+] as const;
 
 function Column({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -37,6 +46,7 @@ function Item({ to, href, children }: { to?: string; href?: string; children: Re
 export function SiteFooter() {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
+  const prompt = t("footer.askAi.prompt");
 
   return (
     <footer className="border-t border-white/10 pb-11 pt-[70px]" id="contact">
@@ -78,6 +88,24 @@ export function SiteFooter() {
             <Item href={LINKS.youtube}>YouTube</Item>
             <Item href={LINKS.strava}>Strava</Item>
           </Column>
+        </div>
+
+        <div className="mt-14">
+          <p id="footer-ask-ai" className="ep-label">
+            {t("footer.askAi.title")}
+          </p>
+          <ul aria-labelledby="footer-ask-ai" className="mt-3 flex flex-wrap gap-x-6">
+            {ASSISTANTS.map((a) => (
+              <Item key={a.url} href={a.url + encodeURIComponent(prompt)}>
+                {a.name ?? t("footer.askAi.google")}
+              </Item>
+            ))}
+            <li>
+              <a href={`${SITE_URL}/llms.txt`} className={ITEM}>
+                {t("footer.askAi.llms")}
+              </a>
+            </li>
+          </ul>
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
