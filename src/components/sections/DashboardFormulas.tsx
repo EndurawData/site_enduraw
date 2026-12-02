@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
  * lecteurs d'écran. Rien ne les annonce. Un appui long (1 s) ou un double-clic
  * sur le bloc les rend nets quelques secondes, puis le flou revient.
  *
- * Coefficients repris du code du dashboard :
+ * Formes reprises du code du dashboard :
  *   · allure corrigée de la pente : backend/activities/adjusted_speeds.py
  *   · découplage cardiaque : backend/activities/matrix_updater.py (_intra_session_drift)
  *   · charge : backend/activities/form_fatigue.py (banister_trimp, hr_reserve_ratio)
@@ -43,13 +43,6 @@ const HOLD_MS = 900;
 const SHOW_MS = 4000;
 /** Au-delà de ce déplacement, l'appui est un défilement, pas un appui long. */
 const MOVE_TOLERANCE = 10;
-
-/** Séparateur décimal de la langue : 0,0289 en français, 0.0289 en anglais. */
-function useNum() {
-  const { i18n } = useTranslation();
-  const comma = ["fr", "es", "de"].includes(i18n.language);
-  return (n: string) => <mn>{comma ? n.replace(".", ",") : n}</mn>;
-}
 
 /**
  * Variable d'une lettre. Pas de classe `italic` ni de `mathvariant` : le
@@ -124,7 +117,6 @@ function useHiddenReveal() {
 
 export function DashboardFormulas({ className }: { className?: string }) {
   const { t } = useTranslation();
-  const n = useNum();
   const hr = t("dashboardPage.api.symbols.hr");
   const rest = t("dashboardPage.api.symbols.rest");
   const { shown, handlers } = useHiddenReveal();
@@ -145,10 +137,16 @@ export function DashboardFormulas({ className }: { className?: string }) {
               <mo>(</mo>
               <mn>1</mn>
               <mo>+</mo>
-              {n("0.0289")}
+              <msub>
+                <V>k</V>
+                <mn>1</mn>
+              </msub>
               <V>p</V>
               <mo>+</mo>
-              {n("0.00152")}
+              <msub>
+                <V>k</V>
+                <mn>2</mn>
+              </msub>
               <msup>
                 <V>p</V>
                 <mn>2</mn>

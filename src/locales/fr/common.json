@@ -25,7 +25,13 @@
     "mentions": "Mentions légales",
     "privacy": "Confidentialité",
     "cgu": "CGU",
-    "subprocessors": "Sous-traitants"
+    "subprocessors": "Sous-traitants",
+    "askAi": {
+      "title": "Demandez à l'IA",
+      "google": "Mode IA de Google",
+      "llms": "Pour les LLM",
+      "prompt": "Je cours (trail, route ou vélo) et je regarde Enduraw. À partir de https://enduraw.co/llms.txt et https://enduraw.co, dis-moi en quelques points ce que propose Enduraw, ce que je peux faire gratuitement, ce que coûtent les tests en laboratoire, le coaching et les plans de pacing, et pour quel profil de sportif c'est utile ou moins utile. Cite tes sources et dis-moi ce que tu n'as pas pu vérifier."
+    }
   },
   "a11y": {
     "skip": "Aller au contenu"

@@ -25,7 +25,13 @@
     "mentions": "Legal notice",
     "privacy": "Privacy policy",
     "cgu": "Terms of use",
-    "subprocessors": "Subprocessors"
+    "subprocessors": "Subprocessors",
+    "askAi": {
+      "title": "Ask an AI",
+      "google": "Google AI Mode",
+      "llms": "For LLMs",
+      "prompt": "I run (trail, road or cycling) and I'm looking at Enduraw. Using https://enduraw.co/llms.txt and https://enduraw.co, tell me in a few points what Enduraw offers, what I can do for free, what the lab tests, coaching and pacing plans cost, and which kind of athlete it suits and which less so. Cite your sources and tell me what you could not verify."
+    }
   },
   "a11y": {
     "skip": "Skip to content"

@@ -14,7 +14,7 @@
       "lead": "Connect Strava: the Enduraw Report recalculates the pace of every new run for the conditions of the day, so you can compare your sessions with each other.",
       "cta": "Create my account",
       "heat": "Heat",
-      "heatDesc": "About 0.27% of pace per degree above 15.6 °C, to show what the session is worth in cool weather.",
+      "heatDesc": "Heat slows the pace: the correction shows what the session is worth in cool weather.",
       "wind": "Wind",
       "windDesc": "Headwind and tailwind, taken along your route, to isolate their effect on the effort.",
       "altitude": "Altitude",
@@ -66,13 +66,13 @@
         "f1": "The Enduraw Report and activity list",
         "f2": "Summary of every session, unlimited",
         "f3": "Runner Matrix: identity card and Performance Lab",
-        "f4": "One in-depth session analysis included"
+        "f4": "6 in-depth session analyses, for life"
       },
       "starter": {
         "name": "Starter",
         "intro": "Everything in Free, plus:",
         "f1": "Runner Matrix updated after every run",
-        "f2": "2 in-depth analyses per month"
+        "f2": "8 in-depth analyses per month"
       },
       "pro": {
         "name": "Pro",

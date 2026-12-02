@@ -14,7 +14,7 @@
       "lead": "Verbinde Strava: Enduraw Report berechnet das Tempo jedes neuen Laufs nach den Bedingungen des Tages neu, damit du deine Einheiten miteinander vergleichen kannst.",
       "cta": "Konto erstellen",
       "heat": "Hitze",
-      "heatDesc": "Etwa 0,27 % Tempo pro Grad über 15,6 °C, damit du siehst, was die Einheit bei kühlem Wetter wert wäre.",
+      "heatDesc": "Hitze bremst das Tempo: Die Korrektur zeigt, was die Einheit bei kühlem Wetter wert wäre.",
       "wind": "Wind",
       "windDesc": "Gegen- und Rückenwind entlang deiner Strecke, um ihren Einfluss auf die Anstrengung zu isolieren.",
       "altitude": "Höhe",
@@ -66,13 +66,13 @@
         "f1": "Enduraw Report und Aktivitätenliste",
         "f2": "Zusammenfassung jeder Einheit, unbegrenzt",
         "f3": "Runner Matrix: Steckbrief und Performance-Labor",
-        "f4": "Eine Tiefenanalyse einer Einheit inklusive"
+        "f4": "6 Tiefenanalysen von Einheiten, unbefristet"
       },
       "starter": {
         "name": "Starter",
         "intro": "Alles aus Kostenlos, dazu:",
         "f1": "Runner Matrix nach jedem Lauf aktualisiert",
-        "f2": "2 Tiefenanalysen pro Monat"
+        "f2": "8 Tiefenanalysen pro Monat"
       },
       "pro": {
         "name": "Pro",

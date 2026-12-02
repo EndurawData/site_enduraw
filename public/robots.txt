@@ -1,3 +1,4 @@
 # https://www.robotstxt.org/robotstxt.html
+# Summary for language models: https://enduraw.co/llms.txt
 User-agent: *
 Disallow:

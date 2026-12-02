@@ -14,7 +14,7 @@
       "lead": "Connectez Strava : le Enduraw Report recalcule l'allure de chaque nouvelle sortie selon les conditions du jour, pour comparer vos séances entre elles.",
       "cta": "Créer mon compte",
       "heat": "Chaleur",
-      "heatDesc": "Environ 0,27 % d'allure par degré au-dessus de 15,6 °C, pour retrouver ce que vaut la séance par temps frais.",
+      "heatDesc": "La chaleur ralentit l'allure : la correction indique ce que vaudrait la séance par temps frais.",
       "wind": "Vent",
       "windDesc": "Vent de face et vent arrière, pris sur votre trajectoire, pour isoler leur effet sur l'effort.",
       "altitude": "Altitude",
@@ -66,13 +66,13 @@
         "f1": "Le Enduraw Report et liste d'activités",
         "f2": "Résumé de chaque séance, illimité",
         "f3": "Runner Matrix : carte d'identité et Labo de performance",
-        "f4": "Une analyse approfondie de séance offerte"
+        "f4": "6 analyses approfondies de séance, à vie"
       },
       "starter": {
         "name": "Starter",
         "intro": "Tout Gratuit, plus :",
         "f1": "Runner Matrix mise à jour après chaque sortie",
-        "f2": "2 analyses approfondies par mois"
+        "f2": "8 analyses approfondies par mois"
       },
       "pro": {
         "name": "Pro",
