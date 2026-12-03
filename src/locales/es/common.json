@@ -49,5 +49,34 @@
     "about": "Quiénes somos: Enduraw, un equipo de ingenieros y científicos del deporte con sede en Chamonix.",
     "careers": "Únete a Enduraw: puestos abiertos y candidaturas espontáneas.",
     "legal": "Información legal de enduraw.co."
+  },
+  "testimonials": {
+    "label": "Lo que dicen los atletas",
+    "items": {
+      "report": {
+        "quote": "Lo descubro en cada sesión, es superinteresante.",
+        "who": "Corredor suscrito · Enduraw Report"
+      },
+      "matrixProgression": {
+        "quote": "Es genial, consigo ver mi progresión.",
+        "who": "Corredor suscrito · Runner Matrix"
+      },
+      "matrixData": {
+        "quote": "¡Impresionante lo que se puede deducir de todos estos datos! Menudo trabajo de data scientist.",
+        "who": "Corredor de trail suscrito · Runner Matrix"
+      },
+      "matrixGeek": {
+        "quote": "Ya he puesto la web en la pantalla de inicio de mi móvil. Me permite friquear a lo grande en cuanto tengo un minuto. Una auténtica gozada.",
+        "who": "Corredor suscrito · Runner Matrix"
+      },
+      "support": {
+        "quote": "¡Tenéis un servicio de atención al cliente de lo mejor! Gracias por este feedback, significa mucho para nosotros, los clientes.",
+        "who": "Cliente de testing · Equipo de rendimiento"
+      },
+      "trail": {
+        "quote": "Enduraw promete mucho más que otras plataformas, sobre todo para los atletas de montaña y trail. El análisis de subidas y bajadas, el pacing específico de cada recorrido y el modelado meteorológico: no he visto nada igual de bien hecho en ningún otro sitio.",
+        "who": "Corredor de trail y montaña · Plan de pacing"
+      }
+    }
   }
 }

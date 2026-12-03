@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { PhotoHero } from "@/components/ui/PhotoHero";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { Action } from "@/components/ui/Action";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { Media } from "@/components/ui/Media";
 import { Frame } from "@/components/ui/Frame";
 import { Phone } from "@/components/ui/Device";
@@ -226,6 +227,13 @@ export default function LabPage() {
               }
             />
           </ol>
+        </div>
+      </section>
+
+      {/* Un retour de client, juste avant les tarifs. */}
+      <section className="ep-section pt-0">
+        <div className="ep-wrap">
+          <Testimonials ids={["support"]} />
         </div>
       </section>
 
