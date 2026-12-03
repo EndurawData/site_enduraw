@@ -49,5 +49,34 @@
     "about": "Wer wir sind: Enduraw, ein Team aus Ingenieuren und Sportwissenschaftlern in Chamonix.",
     "careers": "Bei Enduraw arbeiten: offene Stellen und Initiativbewerbungen.",
     "legal": "Rechtliche Informationen zu enduraw.co."
+  },
+  "testimonials": {
+    "label": "Was Athleten sagen",
+    "items": {
+      "report": {
+        "quote": "Ich entdecke bei jeder Einheit etwas Neues, das ist superspannend.",
+        "who": "Abonnierter Läufer · Enduraw Report"
+      },
+      "matrixProgression": {
+        "quote": "Genial, ich kann meinen Fortschritt sehen.",
+        "who": "Abonnierter Läufer · Runner Matrix"
+      },
+      "matrixData": {
+        "quote": "Beeindruckend, was man aus all diesen Daten herauslesen kann! Starke Data-Science-Arbeit.",
+        "who": "Abonnierter Trailläufer · Runner Matrix"
+      },
+      "matrixGeek": {
+        "quote": "Ich habe die Seite schon auf den Startbildschirm meines Smartphones gelegt. So kann ich nach Herzenslust nerden, sobald ich eine Minute habe. Ein purer Genuss.",
+        "who": "Abonnierter Läufer · Runner Matrix"
+      },
+      "support": {
+        "quote": "Ihr habt einen Kundenservice der Extraklasse! Danke für dieses Feedback, das bedeutet uns Kunden sehr viel.",
+        "who": "Testing-Kunde · Performance-Team"
+      },
+      "trail": {
+        "quote": "Enduraw ist viel vielversprechender als andere Plattformen, besonders für Berg- und Trailathleten. Die Analyse von Anstiegen und Abstiegen, das streckenspezifische Pacing und die Wettermodellierung habe ich nirgendwo sonst so gut umgesetzt gesehen.",
+        "who": "Trail- und Bergläufer · Pacing-Plan"
+      }
+    }
   }
 }

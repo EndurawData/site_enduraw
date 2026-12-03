@@ -7,6 +7,7 @@ import { PhoneShots } from "@/components/sections/PhoneShots";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { DashboardFormulas } from "@/components/sections/DashboardFormulas";
 import { DashboardPlans } from "@/components/sections/DashboardPlans";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { EMAILS, LINKS, mailto } from "@/lib/links";
 import { trackLead } from "@/lib/tracking";
 
@@ -113,6 +114,13 @@ export default function DashboardPage() {
         </div>
       </section>
 
+      {/* Un retour d'athlète sur le report. */}
+      <section className="ep-section pt-0">
+        <div className="ep-wrap">
+          <Testimonials ids={["report"]} />
+        </div>
+      </section>
+
       {/* Météo : celle de la sortie, dans l'analyse ; celle du jour J, dans
           le plan de pacing. */}
       <section className="ep-section pt-0">
@@ -185,6 +193,14 @@ export default function DashboardPage() {
             </div>
             <p className="ep-reveal ep-body text-[15px] lg:pt-5">{t("dashboardPage.pacing.delivery")}</p>
           </div>
+        </div>
+      </section>
+
+      {/* Retours d'athlètes : le pacing en montagne, puis la matrice, juste
+          avant les formules. */}
+      <section className="ep-section pt-0">
+        <div className="ep-wrap">
+          <Testimonials ids={["trail", "matrixProgression", "matrixData"]} />
         </div>
       </section>
 

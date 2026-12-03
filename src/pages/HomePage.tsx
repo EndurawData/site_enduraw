@@ -7,6 +7,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { Figures } from "@/components/sections/Figures";
 import { PhoneShots } from "@/components/sections/PhoneShots";
 import { ContentList, ContentRow, NewTab } from "@/components/sections/ContentRow";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { PeopleList } from "@/components/sections/PeopleList";
 import { latestContent } from "@/data/latestContent";
 import { LINKS } from "@/lib/links";
@@ -69,6 +70,13 @@ export default function HomePage() {
               { src: "/images/captures/matrice-mobile.png", alt: t("home.dashboard.altMatrix") },
             ]}
           />
+        </div>
+      </section>
+
+      {/* Un retour d'athlète sur le dashboard. */}
+      <section className="ep-section pt-0">
+        <div className="ep-wrap">
+          <Testimonials ids={["matrixGeek"]} />
         </div>
       </section>
 
