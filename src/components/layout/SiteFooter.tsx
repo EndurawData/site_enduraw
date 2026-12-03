@@ -73,7 +73,7 @@ export function SiteFooter() {
           </Column>
 
           <Column title={t("footer.contact")}>
-            <Item href={mailto(EMAILS.communication)}>{EMAILS.communication}</Item>
+            <Item href={mailto(EMAILS.media)}>{EMAILS.media}</Item>
             <Item href={mailto(EMAILS.performance)}>{EMAILS.performance}</Item>
             <li className="ep-body pt-2 text-[15px] text-white/[0.62]">
               {ADDRESS.street}

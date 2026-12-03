@@ -30,7 +30,6 @@ export const LINKS = {
 export const EMAILS = {
   performance: "performance@enduraw.co",
   dashboard: "dashboard@enduraw.co",
-  communication: "communication@enduraw.co",
   media: "media@enduraw.co",
 } as const;
 

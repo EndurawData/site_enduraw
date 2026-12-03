@@ -80,7 +80,7 @@ function Logo({ org, className }: { org: Org; className?: string }) {
 
 export default function ConferencesPage() {
   const { t } = useTranslation();
-  const contact = mailto(EMAILS.communication, t("conferencesPage.subject"));
+  const contact = mailto(EMAILS.media, t("conferencesPage.subject"));
 
   return (
     <>

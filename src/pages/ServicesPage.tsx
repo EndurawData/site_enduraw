@@ -100,8 +100,8 @@ export default function ServicesPage() {
               </li>
               <li>
                 {t("servicesPage.contact.conferences")}{" "}
-                <a href={mailto(EMAILS.communication)} className="ep-inline-link">
-                  {EMAILS.communication}
+                <a href={mailto(EMAILS.media)} className="ep-inline-link">
+                  {EMAILS.media}
                 </a>
               </li>
             </ul>

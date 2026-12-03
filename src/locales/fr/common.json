@@ -78,5 +78,15 @@
         "who": "Traileur et coureur de montagne · Plan de pacing"
       }
     }
+  },
+  "contactDialog": {
+    "title": "Écrire à l'équipe",
+    "lead": "Copiez l'adresse, ou ouvrez votre messagerie.",
+    "copy": "Copier",
+    "copied": "Copié",
+    "copyFailed": "Copie impossible : sélectionnez l'adresse à la main.",
+    "subject": "Objet",
+    "open": "Ouvrir ma messagerie",
+    "close": "Fermer"
   }
 }
