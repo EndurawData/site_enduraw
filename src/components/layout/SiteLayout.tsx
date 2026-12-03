@@ -5,6 +5,7 @@ import { SiteNav } from "./SiteNav";
 import { SiteFooter } from "./SiteFooter";
 import { HeadManager } from "./HeadManager";
 import { ScrollManager } from "./ScrollManager";
+import { ContactDialog } from "./ContactDialog";
 
 /** La coque commune : barre, contenu, pied de page. Échelle de marque `.ep-shell`. */
 export function SiteLayout() {
@@ -23,6 +24,7 @@ export function SiteLayout() {
         </Suspense>
       </main>
       <SiteFooter />
+      <ContactDialog />
     </div>
   );
 }

@@ -78,5 +78,15 @@
         "who": "Trail and mountain runner · Pacing plan"
       }
     }
+  },
+  "contactDialog": {
+    "title": "Write to the team",
+    "lead": "Copy the address, or open your mail app.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFailed": "Couldn't copy: select the address by hand.",
+    "subject": "Subject",
+    "open": "Open my mail app",
+    "close": "Close"
   }
 }

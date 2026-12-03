@@ -78,5 +78,15 @@
         "who": "Trail- und Bergläufer · Pacing-Plan"
       }
     }
+  },
+  "contactDialog": {
+    "title": "An das Team schreiben",
+    "lead": "Adresse kopieren oder Mail-App öffnen.",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "copyFailed": "Kopieren fehlgeschlagen: Adresse bitte von Hand markieren.",
+    "subject": "Betreff",
+    "open": "Mail-App öffnen",
+    "close": "Schließen"
   }
 }

@@ -78,5 +78,15 @@
         "who": "Corredor de trail y montaña · Plan de pacing"
       }
     }
+  },
+  "contactDialog": {
+    "title": "Escribir al equipo",
+    "lead": "Copia la dirección o abre tu correo.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "copyFailed": "No se pudo copiar: selecciona la dirección a mano.",
+    "subject": "Asunto",
+    "open": "Abrir mi correo",
+    "close": "Cerrar"
   }
 }

@@ -685,3 +685,41 @@ body {
   font-size: 28px;
   color: rgba(255, 255, 255, 0.4);
 }
+
+/* ─── Pop-up de contact (ContactDialog) ───────────────────────────────────
+   Le sas avant la messagerie : angles droits, pas d'ombre, un pas de surface
+   et un filet, comme le reste du site. */
+.ep-contact-dialog {
+  width: min(100% - 32px, 460px);
+  max-width: none;
+  margin: auto;
+  padding: 0;
+  color: var(--ep-white);
+  background: rgb(var(--ep-s1-rgb));
+  border: 1px solid var(--ep-line-2);
+  border-radius: 0;
+}
+/* Le défilement ne passe pas à la page dessous. */
+.ep-contact-dialog:modal {
+  overscroll-behavior: contain;
+}
+.ep-contact-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.ep-contact-dialog[open] {
+  animation: ep-contact-in 0.2s var(--ep-ease, ease-out);
+}
+@keyframes ep-contact-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ep-contact-dialog[open] {
+    animation: none;
+  }
+}
