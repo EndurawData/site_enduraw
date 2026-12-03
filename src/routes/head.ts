@@ -51,7 +51,7 @@ function organization(t: TFunction) {
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/logo512.png`,
     description: t("seo.tagline"),
-    email: "communication@enduraw.co",
+    email: "media@enduraw.co",
     address: {
       "@type": "PostalAddress",
       streetAddress: ADDRESS.street,
