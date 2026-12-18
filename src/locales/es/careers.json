@@ -5,6 +5,7 @@
       "title": "Únete a Enduraw",
       "lead": "¿Ningún puesto encaja contigo? Envía una candidatura espontánea."
     },
+    "notice": "No nos comprometemos a responder a las candidaturas espontáneas. Se consultarán cuando se abra un puesto.",
     "apply": "Enviar mi candidatura",
     "steps": {
       "title": "Tres pasos para unirte",
@@ -15,11 +16,11 @@
       },
       "review": {
         "title": "Estudiamos tu perfil",
-        "text": "El equipo lee cada candidatura recibida."
+        "text": "El equipo consulta las candidaturas recibidas cuando se abre un puesto."
       },
       "talk": {
         "title": "Hablamos",
-        "text": "Si tu perfil encaja con nuestros proyectos, te contactamos para una primera conversación."
+        "text": "Si tu perfil encaja con un puesto abierto, te contactamos para una primera conversación."
       }
     }
   }
