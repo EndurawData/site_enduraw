@@ -23,7 +23,10 @@ export default function CareersPage() {
             {t("careersPage.apply")}
           </Action>
         }
-      />
+      >
+        {/* Pas de promesse de réponse : on le dit clairement, juste sous le bouton. */}
+        <p className="ep-callout mt-6 max-w-[46ch] !text-white/85">{t("careersPage.notice")}</p>
+      </PhotoHero>
 
       {/* Trois étapes, numérotées parce que c'est une vraie séquence. */}
       <section className="ep-section">

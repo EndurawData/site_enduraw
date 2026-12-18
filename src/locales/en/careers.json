@@ -5,6 +5,7 @@
       "title": "Join Enduraw",
       "lead": "No position that fits you? Send a spontaneous application."
     },
+    "notice": "We are not committed to replying to spontaneous applications. They will be reviewed when a position opens.",
     "apply": "Send my application",
     "steps": {
       "title": "Three steps to join us",
@@ -15,11 +16,11 @@
       },
       "review": {
         "title": "We review your profile",
-        "text": "The team reads every application we receive."
+        "text": "The team reviews the applications we have received when a position opens."
       },
       "talk": {
         "title": "Let's talk",
-        "text": "If your profile matches our projects, we get back to you for a first conversation."
+        "text": "If your profile fits an open position, we get back to you for a first conversation."
       }
     }
   }

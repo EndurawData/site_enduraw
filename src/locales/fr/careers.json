@@ -5,6 +5,7 @@
       "title": "Rejoindre Enduraw",
       "lead": "Aucun poste ne vous correspond ? Envoyez une candidature spontanée."
     },
+    "notice": "Nous ne nous engageons pas à répondre aux candidatures spontanées. Elles seront consultées lorsqu'un poste s'ouvrira.",
     "apply": "Envoyer ma candidature",
     "steps": {
       "title": "Trois étapes pour nous rejoindre",
@@ -15,11 +16,11 @@
       },
       "review": {
         "title": "Nous étudions votre profil",
-        "text": "L'équipe lit chaque candidature reçue."
+        "text": "L'équipe consulte les candidatures reçues lorsqu'un poste s'ouvre."
       },
       "talk": {
         "title": "On en discute",
-        "text": "Si votre profil rejoint nos projets, nous revenons vers vous pour un premier échange."
+        "text": "Si votre profil correspond à un poste ouvert, nous revenons vers vous pour un premier échange."
       }
     }
   }
