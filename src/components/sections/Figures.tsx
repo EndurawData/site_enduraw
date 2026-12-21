@@ -8,9 +8,9 @@ import { useTranslation } from "react-i18next";
  * et un fond s1, la bande garde la page sans conteneur.
  */
 export const FIGURES = [
-  { value: 15460, digits: 0, unit: "", key: "users" },
-  { value: 6.7, digits: 1, unit: "M", key: "activities" },
-  { value: 11.3, digits: 1, unit: "M km", key: "distance" },
+  { value: 18132, digits: 0, unit: "", key: "users" },
+  { value: 13, digits: 0, unit: "M", key: "activities" },
+  { value: 3474, digits: 0, unit: "", key: "matrices" },
 ] as const;
 
 export function Figures() {
