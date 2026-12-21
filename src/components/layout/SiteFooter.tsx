@@ -73,7 +73,9 @@ export function SiteFooter() {
           </Column>
 
           <Column title={t("footer.contact")}>
+            {/* Même ordre et mêmes lignes que « Média / Dashboard / Services » dans la colonne Site : pas besoin de les répéter. */}
             <Item href={mailto(EMAILS.media)}>{EMAILS.media}</Item>
+            <Item href={mailto(EMAILS.dashboard)}>{EMAILS.dashboard}</Item>
             <Item href={mailto(EMAILS.performance)}>{EMAILS.performance}</Item>
             <li className="ep-body pt-2 text-[15px] text-white/[0.62]">
               {ADDRESS.street}
