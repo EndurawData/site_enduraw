@@ -52,8 +52,8 @@
   },
   "figures": {
     "aria": "Enduraw en chiffres",
-    "users": "Utilisateurs du Enduraw Report dans le monde",
+    "users": "Utilisateurs du Dashboard",
     "activities": "Activités traitées et analysées",
-    "distance": "Kilomètres analysés"
+    "matrices": "Matrices créées"
   }
 }
