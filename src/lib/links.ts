@@ -38,11 +38,11 @@ export const mailto = (address: string, subject?: string) =>
 
 /** Adresse du Performance Center. */
 export const ADDRESS = {
-  street: "185 clos du tour noir",
+  street: "185 Clos du Tour Noir",
   postalCode: "74400",
   locality: "Chamonix-Mont-Blanc",
   country: "FR",
-  display: "185 clos du tour noir, 74400 Chamonix",
+  display: "185 Clos du Tour Noir, 74400 Chamonix",
 } as const;
 
 export const SITE_URL = "https://enduraw.co";
