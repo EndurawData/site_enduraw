@@ -3,6 +3,7 @@
 @import "./styles/fonts.css";
 @import "./styles/brand.css";
 @import "./styles/site.css";
+@import "./styles/noel.css";
 
 @tailwind base;
 @tailwind components;
