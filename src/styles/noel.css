@@ -1,0 +1,278 @@
+/* ════════════════════════════════════════════════════════════════════════
+   Quiz de Noël 2026 (/noel) : la DA des stories du calendrier de l'avent.
+
+   Rouge, vert, jaune et corail viennent des stories, pas de la charte : ils
+   ne sortent pas de `.noel`. À retirer avec la page une fois le jeu terminé.
+   ════════════════════════════════════════════════════════════════════════ */
+.noel {
+  --noel-red: #e63845;
+  --noel-green: #299d5c;
+  --noel-yellow: #ffd54a;
+  --noel-coral: #ff7f5c;
+  --noel-navy: #14376f;
+  --noel-card: #041635;
+  --noel-teal: #4791a8;
+  --noel-snow: #e6faff;
+  --ep-sky: #6cdcff; /* le ciel des stories, plus clair que le bleu du site */
+
+  padding-top: var(--ep-nav-h);
+}
+
+.noel-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - var(--ep-nav-h) - 48px); /* le haut des conditions reste visible */
+  padding-block: 32px 48px;
+  background:
+    radial-gradient(ellipse 72% 62% at 52% 48%, #000 52%, rgba(0, 0, 0, 0.86) 68%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(205deg, var(--noel-navy) 0%, #0b2350 34%, #1d4c5e 72%, var(--noel-teal) 100%);
+}
+
+@media (min-width: 640px) {
+  .noel-stage {
+    padding-block: 56px 96px;
+  }
+  .noel-stage .noel-garland {
+    margin-top: 0;
+  }
+}
+
+.noel-red {
+  fill: var(--noel-red);
+}
+.noel-green {
+  fill: var(--noel-green);
+}
+.noel-ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  width: clamp(104px, 26vw, 360px);
+}
+.noel-ribbon__line {
+  fill: none;
+  stroke: var(--noel-snow);
+  stroke-width: 3;
+  opacity: 0.8;
+}
+.noel-bow {
+  fill: var(--noel-snow);
+  stroke: var(--noel-red);
+  stroke-width: 4;
+}
+
+.noel-snow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  fill: var(--noel-snow);
+  opacity: 0.55;
+}
+.noel-snow__band {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+.noel-snow__band--top {
+  top: 0;
+  height: 120px;
+}
+.noel-snow__band--sides {
+  display: none;
+  top: 0;
+  height: 100%;
+}
+.noel-snow__band--bottom {
+  bottom: 0;
+  height: 80px;
+}
+@media (min-width: 1100px) {
+  .noel-snow__band--sides {
+    display: block;
+  }
+}
+.noel-flake {
+  position: absolute;
+  fill: none;
+  stroke: var(--noel-snow);
+  stroke-width: 4;
+}
+.noel-flake--a {
+  left: -26px;
+  bottom: 14px;
+  width: clamp(72px, 9vw, 120px);
+}
+.noel-flake--b {
+  left: clamp(64px, 12vw, 180px);
+  bottom: 24px;
+  width: clamp(30px, 4vw, 52px);
+  opacity: 0.6;
+}
+
+/* ─── guirlande : la progression ─────────────────────────────────────── */
+.noel-garland {
+  width: min(100%, 400px);
+  margin-top: 44px; /* téléphone : passe sous le ruban */
+  overflow: visible;
+}
+.noel-garland__wire {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.6);
+  stroke-width: 2;
+}
+.noel-bulb rect {
+  fill: var(--noel-snow);
+}
+.noel-bulb ellipse {
+  fill: var(--noel-card);
+  stroke: rgba(255, 255, 255, 0.5);
+  stroke-width: 1.5;
+  transition: fill 0.3s var(--ep-ease), stroke 0.3s var(--ep-ease);
+}
+.noel-bulb[data-state="lit"] ellipse {
+  fill: var(--noel-red);
+  stroke: none;
+}
+.noel-bulb[data-state="lit"]:nth-of-type(3n + 2) ellipse {
+  fill: var(--noel-green);
+}
+.noel-bulb[data-state="lit"]:nth-of-type(3n) ellipse {
+  fill: var(--noel-yellow);
+}
+.noel-bulb[data-state="current"] ellipse {
+  stroke: var(--noel-yellow);
+  stroke-width: 3;
+}
+.noel-bulb[data-state="on"] ellipse {
+  fill: var(--noel-yellow);
+  stroke: var(--noel-yellow);
+}
+
+/* ─── textes ─────────────────────────────────────────────────────────── */
+.noel-kicker {
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--ep-white);
+}
+.noel-title {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+}
+.noel-count {
+  font-family: "Inter Tight", system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 17px;
+  text-transform: uppercase;
+  color: var(--ep-sky);
+}
+:lang(ja) .noel-count {
+  font-style: normal;
+}
+.noel-question {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+/* ─── réponses et formulaire ─────────────────────────────────────────── */
+.noel-choice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 60px;
+  padding: 14px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: var(--noel-card);
+  color: var(--ep-white);
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.16s var(--ep-ease);
+}
+.noel-choice:hover {
+  border-color: var(--ep-white);
+}
+.noel-choice:has(input:checked) {
+  border-color: var(--ep-sky);
+  outline: 1px solid var(--ep-sky);
+}
+.noel-choice:has(input:focus-visible) {
+  outline: 2px solid var(--ep-sky);
+  outline-offset: 3px;
+}
+.noel-choice input,
+.noel-consent input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  appearance: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  background: transparent;
+}
+.noel-choice input {
+  border-radius: 50%;
+}
+.noel-choice input:checked,
+.noel-consent input:checked {
+  border-color: var(--ep-sky);
+  background: var(--ep-sky);
+  box-shadow: inset 0 0 0 3px var(--noel-card);
+}
+.noel-consent input[aria-invalid="true"] {
+  border-color: var(--noel-coral);
+}
+@media (forced-colors: active) {
+  .noel-choice input,
+  .noel-consent input {
+    appearance: auto;
+  }
+}
+.noel .noel-choice input:focus-visible:focus-visible {
+  outline: none;
+}
+.noel-consent {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  color: var(--ep-white);
+  font-size: 15px;
+  cursor: pointer;
+}
+.noel .noel-input {
+  height: 52px;
+  border-color: rgba(255, 255, 255, 0.5);
+  background: var(--noel-card);
+  font-size: 16px;
+}
+.noel .noel-input:hover:not(:disabled) {
+  border-color: var(--ep-white);
+}
+.noel .noel-input:focus {
+  border-color: var(--ep-sky);
+}
+.noel .noel-input[aria-invalid="true"] {
+  border-color: var(--noel-coral);
+}
+.noel-error {
+  font-size: 15px;
+  color: var(--noel-coral);
+}
+.noel-error:not(:empty) {
+  margin-top: 10px;
+}
+.noel-trap {
+  position: absolute;
+  left: -9999px;
+}
+
+/* Le titre reçoit le focus par script à chaque étape : pas de cadre. */
+.noel [data-step-title]:focus-visible:focus-visible {
+  outline: none;
+}

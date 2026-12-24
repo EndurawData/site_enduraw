@@ -1,0 +1,100 @@
+{
+  "noel": {
+    "name": "Quiz de Noël",
+    "description": "Le quiz de Noël d'Enduraw : 5 questions sur la course à pied, 3 gagnants tirés au sort. Du 25 au 28 décembre 2026.",
+    "kicker": "Noël 2026",
+    "title1": "5 questions,",
+    "title2": "3 gagnants",
+    "lead": "Les réponses étaient dans le calendrier de l'Avent. Répondez, laissez votre email et participez au tirage au sort.",
+    "start": "Commencer le quiz",
+    "before": "Le quiz ouvre le 25 décembre",
+    "closed": "Le quiz est terminé, merci à tous les participants",
+    "dates": "Jusqu'au 28 décembre 2026 à 23 h 59, heure de Paris",
+    "count": "Question {{n}} / {{total}}",
+    "next": "Continuer",
+    "back": "Retour",
+    "pick": "Choisissez une réponse pour continuer",
+    "email": {
+      "title": "Où vous joindre si vous gagnez ?",
+      "label": "Votre email",
+      "hint": "Une seule participation par personne. Votre email sert uniquement à ce jeu.",
+      "accept": "J'accepte les conditions de participation",
+      "read": "Lire les conditions",
+      "send": "Envoyer mes réponses",
+      "sending": "Envoi en cours…"
+    },
+    "errors": {
+      "email": "Vérifiez votre adresse, par exemple prenom@exemple.fr",
+      "already": "Cet email a déjà participé. Seule la première participation compte",
+      "rules": "Acceptez les conditions pour participer",
+      "failed": "L'envoi n'a pas abouti. Vos réponses sont toujours là, réessayez dans un instant"
+    },
+    "result": {
+      "saved": "Participation enregistrée",
+      "text": "Merci d'avoir joué. Tirage au sort le 29 décembre, les gagnants seront prévenus par email."
+    },
+    "questions": {
+      "q1": {
+        "title": "Arthrose de la hanche ou du genou : coureurs loisir vs sédentaires ?",
+        "a1": "3,5 % vs 10,2 %",
+        "a2": "10,2 % vs 3,5 %"
+      },
+      "q2": {
+        "title": "Pour la plupart des efforts, quand faut-il boire ?",
+        "a1": "Avant d'avoir soif",
+        "a2": "Selon la soif",
+        "a3": "1 L par heure minimum"
+      },
+      "q3": {
+        "title": "Quelle part de leur volume les élites courent-elles en basse intensité ?",
+        "a1": "~20 %",
+        "a2": "~50 %",
+        "a3": "~80 %"
+      },
+      "q4": {
+        "title": "Une vraie recharge en glucides avant un marathon, c'est… ?",
+        "a1": "Un gros plat de pâtes la veille",
+        "a2": "10–12 g/kg/jour pendant 36 à 48 h",
+        "a3": "3 g/kg le matin"
+      },
+      "q5": {
+        "title": "Au bout de combien de temps d'arrêt complet le VO2max baisse-⁠t-⁠il de façon mesurable ?",
+        "a1": "3 jours",
+        "a2": "~2 semaines",
+        "a3": "2 mois"
+      }
+    },
+    "rules": {
+      "title": "Conditions de participation",
+      "free": {
+        "title": "Le jeu",
+        "text": "Jeu gratuit, sans obligation d'achat, organisé par Enduraw SAS, 185 Clos du Tour Noir, 74400 Chamonix-Mont-Blanc."
+      },
+      "who": {
+        "title": "Qui peut jouer",
+        "text": "Toute personne majeure, avec une adresse email valide. Une seule participation par personne."
+      },
+      "when": {
+        "title": "Quand",
+        "text": "Du 25 décembre 2026 à 0 h au 28 décembre 2026 à 23 h 59, heure de Paris."
+      },
+      "winners": {
+        "title": "Les gagnants",
+        "text": "Tirage au sort le 29 décembre 2026 : 3 gagnants différents, tirés au sort parmi les 5/5. S'il y en a moins de trois, les places restantes vont aux meilleurs scores suivants, départagés par tirage au sort."
+      },
+      "prizes": {
+        "title": "Les lots",
+        "text": "3 lots à gagner, un par gagnant : un maillot Enduraw, un mois de Dashboard Pro et un plan de pacing."
+      },
+      "contact": {
+        "title": "Et après",
+        "text": "Les gagnants sont prévenus par email. Sans réponse 7 jours après cet email, le lot revient à un autre participant : tirage parmi les autres 5/5, sinon meilleurs scores suivants."
+      },
+      "data": {
+        "title": "Vos données",
+        "text": "Votre email et vos réponses servent uniquement à ce jeu et sont supprimés au plus tard le 31 janvier 2027. Pour y accéder ou les supprimer : media@enduraw.co."
+      },
+      "instagram": "Ce jeu n'est ni géré ni parrainé par Instagram."
+    }
+  }
+}

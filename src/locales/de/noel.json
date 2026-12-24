@@ -1,0 +1,100 @@
+{
+  "noel": {
+    "name": "Weihnachtsquiz",
+    "description": "Das Weihnachtsquiz von Enduraw: 5 Fragen rund ums Laufen, 3 ausgeloste Gewinner. Vom 25. bis 28. Dezember 2026.",
+    "kicker": "Weihnachten 2026",
+    "title1": "5 Fragen,",
+    "title2": "3 Gewinner",
+    "lead": "Die Antworten standen im Adventskalender. Mach das Quiz, hinterlass deine E-Mail und nimm an der Verlosung teil.",
+    "start": "Quiz starten",
+    "before": "Das Quiz startet am 25. Dezember",
+    "closed": "Das Quiz ist beendet, danke an alle, die mitgemacht haben",
+    "dates": "Bis 28. Dezember 2026, 23:59 Uhr Pariser Zeit",
+    "count": "Frage {{n}} / {{total}}",
+    "next": "Weiter",
+    "back": "Zurück",
+    "pick": "Wähle eine Antwort, um fortzufahren",
+    "email": {
+      "title": "Wo erreichen wir dich, wenn du gewinnst?",
+      "label": "Deine E-Mail",
+      "hint": "Eine Teilnahme pro Person. Deine E-Mail wird nur für dieses Gewinnspiel verwendet.",
+      "accept": "Ich akzeptiere die Teilnahmebedingungen",
+      "read": "Bedingungen lesen",
+      "send": "Antworten senden",
+      "sending": "Wird gesendet…"
+    },
+    "errors": {
+      "email": "Prüfe deine Adresse, zum Beispiel name@beispiel.de",
+      "already": "Mit dieser E-Mail wurde bereits teilgenommen. Nur die erste Teilnahme zählt",
+      "rules": "Akzeptiere die Bedingungen, um teilzunehmen",
+      "failed": "Das Senden hat nicht geklappt. Deine Antworten sind noch da, versuch es gleich noch einmal"
+    },
+    "result": {
+      "saved": "Teilnahme gespeichert",
+      "text": "Danke fürs Mitmachen. Die Auslosung ist am 29. Dezember, die Gewinner werden per E-Mail benachrichtigt."
+    },
+    "questions": {
+      "q1": {
+        "title": "Hüft- oder Kniearthrose: Freizeitläufer vs. Inaktive?",
+        "a1": "3,5 % vs. 10,2 %",
+        "a2": "10,2 % vs. 3,5 %"
+      },
+      "q2": {
+        "title": "Wann solltest du bei den meisten Belastungen trinken?",
+        "a1": "Bevor du Durst hast",
+        "a2": "Nach Durstgefühl",
+        "a3": "Mindestens 1 L pro Stunde"
+      },
+      "q3": {
+        "title": "Welchen Anteil ihres Umfangs laufen Eliteläufer mit niedriger Intensität?",
+        "a1": "~20 %",
+        "a2": "~50 %",
+        "a3": "~80 %"
+      },
+      "q4": {
+        "title": "Was ist echtes Carboloading vor einem Marathon?",
+        "a1": "Ein großer Teller Nudeln am Vorabend",
+        "a2": "10–12 g/kg/Tag über 36 bis 48 h",
+        "a3": "3 g/kg am Morgen"
+      },
+      "q5": {
+        "title": "Nach welcher kompletten Trainingspause sinkt die VO2max messbar?",
+        "a1": "3 Tage",
+        "a2": "~2 Wochen",
+        "a3": "2 Monate"
+      }
+    },
+    "rules": {
+      "title": "Teilnahmebedingungen",
+      "free": {
+        "title": "Das Gewinnspiel",
+        "text": "Kostenlos und ohne Kaufverpflichtung, veranstaltet von Enduraw SAS, 185 Clos du Tour Noir, 74400 Chamonix-Mont-Blanc, Frankreich."
+      },
+      "who": {
+        "title": "Wer teilnehmen kann",
+        "text": "Alle ab 18 Jahren mit einer gültigen E-Mail-Adresse. Eine Teilnahme pro Person."
+      },
+      "when": {
+        "title": "Wann",
+        "text": "Vom 25. Dezember 2026, 0:00 Uhr, bis 28. Dezember 2026, 23:59 Uhr, Pariser Zeit."
+      },
+      "winners": {
+        "title": "Die Gewinner",
+        "text": "Auslosung am 29. Dezember 2026: 3 verschiedene Gewinner, ausgelost unter allen mit 5/5. Sind es weniger als drei, gehen die übrigen Plätze an die nächstbesten Ergebnisse, bei Gleichstand entscheidet das Los."
+      },
+      "prizes": {
+        "title": "Die Preise",
+        "text": "3 Preise, einer pro Gewinner: ein Enduraw-Trikot, ein Monat Dashboard Pro und ein Pacing-Plan."
+      },
+      "contact": {
+        "title": "Wie es weitergeht",
+        "text": "Die Gewinner werden per E-Mail benachrichtigt. Ohne Antwort innerhalb von 7 Tagen nach dieser E-Mail geht der Preis an eine andere Person: ausgelost unter den übrigen 5/5, sonst unter den nächstbesten Ergebnissen."
+      },
+      "data": {
+        "title": "Deine Daten",
+        "text": "Deine E-Mail und deine Antworten dienen nur diesem Gewinnspiel und werden spätestens am 31. Januar 2027 gelöscht. Auskunft oder Löschung: media@enduraw.co."
+      },
+      "instagram": "Dieses Gewinnspiel wird von Instagram weder betrieben noch gesponsert."
+    }
+  }
+}

@@ -101,6 +101,14 @@ export const ROUTES: RouteDef[] = [
     parent: "/about",
   },
   {
+    // Jeu concours du 25 au 28 décembre 2026, partagé par lien : hors du menu et des moteurs.
+    path: "/noel",
+    load: () => import("@/pages/NoelPage"),
+    title: "noel.name",
+    description: "noel.description",
+    indexable: false,
+  },
+  {
     path: "/mentions-legales",
     load: () => import("@/pages/legal/MentionsPage"),
     title: "footer.mentions",

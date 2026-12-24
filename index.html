@@ -49,6 +49,9 @@
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};
   if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
   var go=function(){var t=b.createElement(e);t.async=!0;t.src=v;b.head.appendChild(t)};
+  /* Pas sur le quiz de Noël : on y saisit un email, promis à ce seul jeu, et le
+     pixel peut lire les champs de formulaire. */
+  if(!/^\/noel/.test(f.location.pathname))
   f.addEventListener('load',function(){setTimeout(go,3000)});
   }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '1500297748362721');

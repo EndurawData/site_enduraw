@@ -1,0 +1,100 @@
+{
+  "noel": {
+    "name": "Christmas quiz",
+    "description": "The Enduraw Christmas quiz: 5 questions about running, 3 winners drawn at random. 25 to 28 December 2026.",
+    "kicker": "Christmas 2026",
+    "title1": "5 questions,",
+    "title2": "3 winners",
+    "lead": "The answers were in the advent calendar. Take the quiz, leave your email and enter the draw.",
+    "start": "Start the quiz",
+    "before": "The quiz opens on 25 December",
+    "closed": "The quiz is over, thank you to everyone who took part",
+    "dates": "Until 28 December 2026 at 23:59, Paris time",
+    "count": "Question {{n}} / {{total}}",
+    "next": "Continue",
+    "back": "Back",
+    "pick": "Choose an answer to continue",
+    "email": {
+      "title": "Where can we reach you if you win?",
+      "label": "Your email",
+      "hint": "One entry per person. Your email is used for this contest only.",
+      "accept": "I accept the contest rules",
+      "read": "Read the rules",
+      "send": "Send my answers",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "email": "Check your address, for example name@example.com",
+      "already": "This email has already been entered. Only the first entry counts",
+      "rules": "Accept the rules to enter",
+      "failed": "Your entry did not go through. Your answers are still here, try again in a moment"
+    },
+    "result": {
+      "saved": "Entry recorded",
+      "text": "Thank you for playing. The draw takes place on 29 December and winners will be notified by email."
+    },
+    "questions": {
+      "q1": {
+        "title": "Hip or knee osteoarthritis: recreational runners vs sedentary people?",
+        "a1": "3.5% vs 10.2%",
+        "a2": "10.2% vs 3.5%"
+      },
+      "q2": {
+        "title": "For most efforts, when should you drink?",
+        "a1": "Before you feel thirsty",
+        "a2": "When you feel thirsty",
+        "a3": "At least 1 L per hour"
+      },
+      "q3": {
+        "title": "What share of their volume do elite runners cover at low intensity?",
+        "a1": "~20%",
+        "a2": "~50%",
+        "a3": "~80%"
+      },
+      "q4": {
+        "title": "What does a real carbohydrate load before a marathon look like?",
+        "a1": "A big plate of pasta the night before",
+        "a2": "10–12 g/kg/day for 36 to 48 h",
+        "a3": "3 g/kg in the morning"
+      },
+      "q5": {
+        "title": "After how long without any training does VO2max drop measurably?",
+        "a1": "3 days",
+        "a2": "~2 weeks",
+        "a3": "2 months"
+      }
+    },
+    "rules": {
+      "title": "Contest rules",
+      "free": {
+        "title": "The contest",
+        "text": "Free to enter, no purchase necessary, organised by Enduraw SAS, 185 Clos du Tour Noir, 74400 Chamonix-Mont-Blanc, France."
+      },
+      "who": {
+        "title": "Who can enter",
+        "text": "Anyone aged 18 or over with a valid email address. One entry per person."
+      },
+      "when": {
+        "title": "When",
+        "text": "From 25 December 2026 at 00:00 to 28 December 2026 at 23:59, Paris time."
+      },
+      "winners": {
+        "title": "The winners",
+        "text": "Draw on 29 December 2026: 3 different winners, drawn at random from the 5/5 scores. If there are fewer than three, the remaining places go to the next best scores, with ties settled by a draw."
+      },
+      "prizes": {
+        "title": "The prizes",
+        "text": "3 prizes to win, one per winner: an Enduraw jersey, one month of Dashboard Pro and a pacing plan."
+      },
+      "contact": {
+        "title": "What happens next",
+        "text": "Winners are notified by email. Without a reply 7 days after that email, the prize goes to another participant: drawn from the other 5/5 scores, otherwise from the next best scores."
+      },
+      "data": {
+        "title": "Your data",
+        "text": "Your email and answers are used for this contest only and deleted by 31 January 2027 at the latest. To access or delete them: media@enduraw.co."
+      },
+      "instagram": "This contest is neither run nor sponsored by Instagram."
+    }
+  }
+}

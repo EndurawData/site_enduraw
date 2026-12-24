@@ -1,0 +1,100 @@
+{
+  "noel": {
+    "name": "Quiz de Navidad",
+    "description": "El quiz de Navidad de Enduraw: 5 preguntas sobre correr y 3 ganadores por sorteo. Del 25 al 28 de diciembre de 2026.",
+    "kicker": "Navidad 2026",
+    "title1": "5 preguntas,",
+    "title2": "3 ganadores",
+    "lead": "Las respuestas estaban en el calendario de Adviento. Responde, deja tu email y participa en el sorteo.",
+    "start": "Empezar el quiz",
+    "before": "El quiz se abre el 25 de diciembre",
+    "closed": "El quiz ha terminado, gracias a todos los participantes",
+    "dates": "Hasta el 28 de diciembre de 2026 a las 23:59, hora de París",
+    "count": "Pregunta {{n}} / {{total}}",
+    "next": "Continuar",
+    "back": "Volver",
+    "pick": "Elige una respuesta para continuar",
+    "email": {
+      "title": "¿Dónde te escribimos si ganas?",
+      "label": "Tu email",
+      "hint": "Una sola participación por persona. Tu email se usa solo para este concurso.",
+      "accept": "Acepto las bases del concurso",
+      "read": "Leer las bases",
+      "send": "Enviar mis respuestas",
+      "sending": "Enviando…"
+    },
+    "errors": {
+      "email": "Revisa tu dirección, por ejemplo nombre@ejemplo.com",
+      "already": "Este email ya ha participado. Solo cuenta la primera participación",
+      "rules": "Acepta las bases para participar",
+      "failed": "El envío no se ha completado. Tus respuestas siguen aquí, inténtalo de nuevo en un momento"
+    },
+    "result": {
+      "saved": "Participación registrada",
+      "text": "Gracias por jugar. El sorteo es el 29 de diciembre y avisaremos a los ganadores por email."
+    },
+    "questions": {
+      "q1": {
+        "title": "Artrosis de cadera o rodilla: ¿corredores aficionados vs personas sedentarias?",
+        "a1": "3,5 % vs 10,2 %",
+        "a2": "10,2 % vs 3,5 %"
+      },
+      "q2": {
+        "title": "En la mayoría de los esfuerzos, ¿cuándo hay que beber?",
+        "a1": "Antes de tener sed",
+        "a2": "Según la sed",
+        "a3": "1 L por hora como mínimo"
+      },
+      "q3": {
+        "title": "¿Qué parte de su volumen corre la élite a baja intensidad?",
+        "a1": "~20 %",
+        "a2": "~50 %",
+        "a3": "~80 %"
+      },
+      "q4": {
+        "title": "¿En qué consiste una verdadera carga de hidratos antes de un maratón?",
+        "a1": "Un gran plato de pasta la noche anterior",
+        "a2": "10–12 g/kg/día durante 36 a 48 h",
+        "a3": "3 g/kg por la mañana"
+      },
+      "q5": {
+        "title": "¿Tras cuánto tiempo de parada total baja el VO2max de forma medible?",
+        "a1": "3 días",
+        "a2": "~2 semanas",
+        "a3": "2 meses"
+      }
+    },
+    "rules": {
+      "title": "Bases del concurso",
+      "free": {
+        "title": "El concurso",
+        "text": "Concurso gratuito, sin obligación de compra, organizado por Enduraw SAS, 185 Clos du Tour Noir, 74400 Chamonix-Mont-Blanc, Francia."
+      },
+      "who": {
+        "title": "Quién puede jugar",
+        "text": "Cualquier persona mayor de edad con una dirección de email válida. Una sola participación por persona."
+      },
+      "when": {
+        "title": "Cuándo",
+        "text": "Del 25 de diciembre de 2026 a las 0:00 al 28 de diciembre de 2026 a las 23:59, hora de París."
+      },
+      "winners": {
+        "title": "Los ganadores",
+        "text": "Sorteo el 29 de diciembre de 2026: 3 ganadores diferentes, elegidos por sorteo entre los 5/5. Si hay menos de tres, las plazas restantes son para las siguientes mejores puntuaciones; los empates se resuelven por sorteo."
+      },
+      "prizes": {
+        "title": "Los premios",
+        "text": "3 premios, uno por ganador: una camiseta Enduraw, un mes de Dashboard Pro y un plan de pacing."
+      },
+      "contact": {
+        "title": "Y después",
+        "text": "Avisamos a los ganadores por email. Sin respuesta 7 días después de ese email, el premio pasa a otro participante: por sorteo entre los demás 5/5 o, si no los hay, entre las siguientes mejores puntuaciones."
+      },
+      "data": {
+        "title": "Tus datos",
+        "text": "Tu email y tus respuestas solo se usan para este concurso y se eliminan como máximo el 31 de enero de 2027. Para acceder a ellos o eliminarlos: media@enduraw.co."
+      },
+      "instagram": "Instagram no gestiona ni patrocina este concurso."
+    }
+  }
+}
