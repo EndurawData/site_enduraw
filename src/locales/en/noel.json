@@ -31,7 +31,7 @@
     },
     "result": {
       "saved": "Entry recorded",
-      "text": "Thank you for playing. Winners will be notified by email after 28 December."
+      "text": "Thank you for playing. The draw takes place on 29 December and winners will be notified by email."
     },
     "questions": {
       "q1": {
@@ -80,11 +80,11 @@
       },
       "winners": {
         "title": "The winners",
-        "text": "3 different winners, drawn at random from the 5/5 scores. If there are fewer than three, the remaining places go to the next best scores, with ties settled by a draw."
+        "text": "Draw on 29 December 2026: 3 different winners, drawn at random from the 5/5 scores. If there are fewer than three, the remaining places go to the next best scores, with ties settled by a draw."
       },
       "prizes": {
         "title": "The prizes",
-        "text": "Three prizes, one per winner."
+        "text": "An Enduraw jersey, one month of Dashboard Pro and a pacing plan. One prize per winner, assigned in the order of the draw."
       },
       "contact": {
         "title": "What happens next",
@@ -93,7 +93,8 @@
       "data": {
         "title": "Your data",
         "text": "Your email and answers are used for this contest only and deleted by 31 January 2027 at the latest. To access or delete them: media@enduraw.co."
-      }
+      },
+      "instagram": "This contest is neither run nor sponsored by Instagram."
     }
   }
 }

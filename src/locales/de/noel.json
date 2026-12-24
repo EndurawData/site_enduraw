@@ -31,7 +31,7 @@
     },
     "result": {
       "saved": "Teilnahme gespeichert",
-      "text": "Danke fürs Mitmachen. Die Gewinner werden nach dem 28. Dezember per E-Mail benachrichtigt."
+      "text": "Danke fürs Mitmachen. Die Auslosung ist am 29. Dezember, die Gewinner werden per E-Mail benachrichtigt."
     },
     "questions": {
       "q1": {
@@ -80,11 +80,11 @@
       },
       "winners": {
         "title": "Die Gewinner",
-        "text": "3 verschiedene Gewinner, ausgelost unter allen mit 5/5. Sind es weniger als drei, gehen die übrigen Plätze an die nächstbesten Ergebnisse, bei Gleichstand entscheidet das Los."
+        "text": "Auslosung am 29. Dezember 2026: 3 verschiedene Gewinner, ausgelost unter allen mit 5/5. Sind es weniger als drei, gehen die übrigen Plätze an die nächstbesten Ergebnisse, bei Gleichstand entscheidet das Los."
       },
       "prizes": {
         "title": "Die Preise",
-        "text": "Drei Preise, einer pro Gewinner."
+        "text": "Ein Enduraw-Trikot, ein Monat Dashboard Pro und ein Pacing-Plan. Ein Preis pro Gewinner, vergeben in der Reihenfolge der Auslosung."
       },
       "contact": {
         "title": "Wie es weitergeht",
@@ -93,7 +93,8 @@
       "data": {
         "title": "Deine Daten",
         "text": "Deine E-Mail und deine Antworten dienen nur diesem Gewinnspiel und werden spätestens am 31. Januar 2027 gelöscht. Auskunft oder Löschung: media@enduraw.co."
-      }
+      },
+      "instagram": "Dieses Gewinnspiel wird von Instagram weder betrieben noch gesponsert."
     }
   }
 }

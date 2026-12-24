@@ -41,6 +41,7 @@ export default function NoelPage() {
                 </div>
               ))}
             </dl>
+            <p className="mt-3 text-[12px] text-white/55">{t("noel.rules.instagram")}</p>
           </div>
         </div>
       </section>

@@ -31,7 +31,7 @@
     },
     "result": {
       "saved": "Participación registrada",
-      "text": "Gracias por jugar. Avisaremos a los ganadores por email después del 28 de diciembre."
+      "text": "Gracias por jugar. El sorteo es el 29 de diciembre y avisaremos a los ganadores por email."
     },
     "questions": {
       "q1": {
@@ -80,11 +80,11 @@
       },
       "winners": {
         "title": "Los ganadores",
-        "text": "3 ganadores diferentes, elegidos por sorteo entre los 5/5. Si hay menos de tres, las plazas restantes son para las siguientes mejores puntuaciones; los empates se resuelven por sorteo."
+        "text": "Sorteo el 29 de diciembre de 2026: 3 ganadores diferentes, elegidos por sorteo entre los 5/5. Si hay menos de tres, las plazas restantes son para las siguientes mejores puntuaciones; los empates se resuelven por sorteo."
       },
       "prizes": {
         "title": "Los premios",
-        "text": "Tres premios, uno por ganador."
+        "text": "Una camiseta Enduraw, un mes de Dashboard Pro y un plan de pacing. Un premio por ganador, asignado en el orden del sorteo."
       },
       "contact": {
         "title": "Y después",
@@ -93,7 +93,8 @@
       "data": {
         "title": "Tus datos",
         "text": "Tu email y tus respuestas solo se usan para este concurso y se eliminan como máximo el 31 de enero de 2027. Para acceder a ellos o eliminarlos: media@enduraw.co."
-      }
+      },
+      "instagram": "Instagram no gestiona ni patrocina este concurso."
     }
   }
 }
