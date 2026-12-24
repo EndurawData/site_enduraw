@@ -8,7 +8,8 @@
  */
 
 /** Adresse du script déployé, en `/exec`. Vide : le quiz reste fermé. */
-const DEPLOYED = "";
+const DEPLOYED =
+  "https://script.google.com/macros/s/AKfycbxBq3qt130il1nD6rNAWx5gpdccwVFIB01lp-vc21mZPYdoZWpXhJ4vwc91SBL_A1Bw/exec";
 const ENDPOINT: string = import.meta.env.VITE_NOEL_ENDPOINT ?? DEPLOYED;
 
 const OPENS = Date.parse("2026-12-25T00:00:00+01:00");
